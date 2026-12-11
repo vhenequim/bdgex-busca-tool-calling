@@ -6,3 +6,8 @@ src/pfc_busca/dados/*.json -text
 data/dataset.json -text
 data/lote_validacao.json -text
 data/lote_validacao_2.json -text
+
+# Linguagem do repositório no GitHub: o texto do PFC (LaTeX) não conta como código.
+texto/** linguist-documentation
+*.sty linguist-vendored
+results/**/*.tex linguist-generated
